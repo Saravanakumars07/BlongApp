@@ -1,4 +1,4 @@
-﻿import { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 
 export default function Profile() {
   const [saved, setSaved] = useState(() => {
@@ -42,7 +42,7 @@ export default function Profile() {
     }
   };
 
-  if (!saved) return <p>Loading...</p>;
+  if (!saved) return <div><h1>Profile</h1><p>Please login to view your profile.</p></div>;
 
   return (
     <div>

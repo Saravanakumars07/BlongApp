@@ -40,7 +40,7 @@ export default function Navbar() {
         {!user && <NavLink to="/signup">Signup</NavLink>}
         {user && <NavLink to="/dashboard">Dashboard</NavLink>}
         {user && <NavLink to="/create">Create Post</NavLink>}
-        {user && <NavLink to="/profile">Profile</NavLink>}
+        <NavLink to="/profile">Profile</NavLink>
         {user && <span>{user.name}</span>}
         {user && <button onClick={logout}>Logout</button>}
       </div>
